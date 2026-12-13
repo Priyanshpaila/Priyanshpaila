@@ -5,13 +5,13 @@
 
 <!-- Animated Waving Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFFF,50:3B82F6,100:7F00FF&height=210&section=header&text=Priyansh%20Paila&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Enthusiast%20%E2%80%A2%20React%20%26%20Flutter%20%E2%80%A2%20UI%2FUX%20Craft&descSize=16&descAlignY=58&animation=twinkling" width="100%" alt="Priyansh Paila Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFFF,100:7F00FF&height=190&section=header&text=Priyansh%20Paila&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Enthusiast%20%7C%20React%20and%20Flutter%20%7C%20UI%20Craft&descSize=16&descAlignY=60&animation=fadeIn" alt="Priyansh Paila Header" />
 </p>
 
 <!-- Animated Typing Terminal -->
 <p align="center">
   <img
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=00BFFF&center=true&vCenter=true&width=950&lines=%3E_+React+%2B+Flutter+Developer+in+progress+%E2%9A%A1;%3E_+UI%2FUX+%2B+Clean+Design+%2B+Smooth+Animations+%E2%9C%A8;%3E_+Building+projects%2C+shipping+features%2C+learning+daily+%F0%9F%9A%80;%3E_+Exploring+AI+%2B+ChatGPT+APIs+for+smarter+apps+%F0%9F%A4%96;%3E_+Open+to+collaboration+and+frontend+challenges+%F0%9F%A4%9D"
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=00BFFF&center=true&vCenter=true&width=720&lines=%3E_+React+%26+Flutter+Developer+in+progress+%E2%9A%A1;%3E_+UI%2FUX+%2B+Clean+Design+%2B+Smooth+Animations+%E2%9C%A8;%3E_+Building+projects%2C+shipping+features+daily+%F0%9F%9A%80;%3E_+Exploring+AI+%2B+LLM+APIs+for+smarter+apps+%F0%9F%A4%96;%3E_+Open+to+frontend+%26+full-stack+collaborations+%F0%9F%A4%9D"
     alt="Typing SVG"
   />
 </p>
@@ -40,9 +40,9 @@
   <img src="https://img.shields.io/badge/Based%20in-India%20%F0%9F%87%AE%F0%9F%87%B3-1a1b27?style=flat-square&labelColor=7F00FF" />
 </p>
 
-<!-- Animated Neon Divider -->
+<!-- Gradient Divider -->
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/216656987-6f4b7f4b-5cf3-4b0b-98d5-b15d651d0d3b.gif" width="100%" alt="Animated Divider" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00BFFF,100:7F00FF&height=3" alt="Divider" />
 </p>
 
 ## 🙋‍♂️ About Me
