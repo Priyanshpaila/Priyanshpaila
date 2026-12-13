@@ -207,8 +207,8 @@ const priyansh = {
 
 <!-- Side-by-Side Stats & Top Languages -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=priyanshpaila&show_icons=true&theme=tokyonight&hide_border=true&title_color=00BFFF&icon_color=7F00FF&bg_color=1a1b27" height="175" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshpaila&layout=compact&theme=tokyonight&hide_border=true&title_color=00BFFF&bg_color=1a1b27" height="175" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=priyanshpaila&show_icons=true&theme=tokyonight&hide_border=true&title_color=00BFFF&icon_color=7F00FF&bg_color=1a1b27" height="175" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=priyanshpaila&layout=compact&theme=tokyonight&hide_border=true&title_color=00BFFF&bg_color=1a1b27" height="175" alt="Top Languages" />
 </p>
 
 <!-- Streak Stats -->
@@ -225,9 +225,9 @@ const priyansh = {
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=priyanshpaila&theme=tokyonight&utcOffset=5.5" alt="Productive Time IST" />
 </p>
 
-<!-- Animated Wave Contribution Graph -->
+<!-- Animated Wave Contribution Graph (Cloudflare Workers Endpoint) -->
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=priyanshpaila&theme=tokyo-night&bg_color=1a1b27&color=00BFFF&line=7F00FF&point=00BFFF&area=true&hide_border=true" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=priyanshpaila&theme=tokyo-night&bg_color=1a1b27&color=00BFFF&line=7F00FF&point=00BFFF&area=true&hide_border=true" alt="Activity Graph" />
 </p>
 
 <!-- Gradient Divider -->
@@ -266,7 +266,7 @@ const priyansh = {
 ## ✨ Dev Wisdom & Quote
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quoteColor=c0caf5&authorColor=00BFFF&backgroundColor=1a1b27&symbolColor=7F00FF" alt="Random Dev Quote" />
 </p>
 
 <p align="center">
